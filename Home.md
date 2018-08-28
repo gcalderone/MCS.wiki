@@ -26,3 +26,5 @@ CATALOG_NAME SCHEMA_NAME ?
 3. Need to write a README in the `contrib/libidl` directory and add a single demo program with insert/update/select demo queries.
 
 4. Add the FORTRAN interface and test it.
+
+5. Create and feed the `docs` directory.
