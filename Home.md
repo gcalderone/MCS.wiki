@@ -27,4 +27,4 @@ CATALOG_NAME SCHEMA_NAME ?
 
 4. Add the FORTRAN interface and test it.
 
-5. Create and feed the `docs` directory.
+5. Move the directory `doc` to `docs` and add an .md file.
